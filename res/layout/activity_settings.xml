@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="?attr/pageBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="8dp"
+        android:paddingRight="@dimen/list_padding_h">
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/backButtonTransitionDrawable"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:text="@string/settings"
+            android:textSize="@dimen/text_size_page"
+            android:textColor="?attr/textPrimary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbarStyle="outsideOverlay"
+        android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+        android:scrollbarSize="3dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_appearance" />
+
+        <LinearLayout
+            android:id="@+id/btn_theme"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_theme" />
+
+            <TextView
+                android:id="@+id/theme_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_dark_mode"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/theme_dark_mode" />
+
+            <TextView
+                android:id="@+id/dark_mode_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_ui_scale"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_ui_scale" />
+
+            <TextView
+                android:id="@+id/ui_scale_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_ui_form"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_ui_form" />
+
+            <TextView
+                android:id="@+id/ui_form_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_mini_style"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_mini_style" />
+
+            <TextView
+                android:id="@+id/mini_style_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_mini_dynamic_color"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_mini_dynamic_color" />
+
+            <TextView
+                android:id="@+id/mini_dynamic_color_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_bg_extract"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_bg_extract" />
+
+            <TextView
+                android:id="@+id/bg_extract_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_controls_theme"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_bg_controls_theme" />
+
+            <TextView
+                android:id="@+id/controls_theme_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_bg_spots"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_bg_spots" />
+
+            <TextView
+                android:id="@+id/bg_spots_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_lyric_anim"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_lyric_anim" />
+
+            <TextView
+                android:id="@+id/lyric_anim_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_lyric_align_portrait"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_lyric_align_portrait" />
+
+            <TextView
+                android:id="@+id/lyric_align_portrait_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_lyric_align_landscape"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_lyric_align_landscape" />
+
+            <TextView
+                android:id="@+id/lyric_align_landscape_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_lyric_word"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_lyric_word" />
+
+            <TextView
+                android:id="@+id/lyric_word_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_storage" />
+
+        <LinearLayout
+            android:id="@+id/btn_download_location"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_download_location" />
+
+            <TextView
+                android:id="@+id/download_location_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_clear_cache"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_clear_cache" />
+
+            <TextView
+                android:id="@+id/cache_size_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_clear_unused"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_clear_unused" />
+
+            <TextView
+                android:id="@+id/clear_unused_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_auto_clean"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_auto_clean" />
+
+            <TextView
+                android:id="@+id/auto_clean_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_playback" />
+
+        <LinearLayout
+            android:id="@+id/btn_quality_play"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_quality_play" />
+
+            <TextView
+                android:id="@+id/quality_play_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_quality_download"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_quality_download" />
+
+            <TextView
+                android:id="@+id/quality_download_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_play_download"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_play_download" />
+
+            <TextView
+                android:id="@+id/play_download_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_control" />
+
+        <LinearLayout
+            android:id="@+id/btn_media_button"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_media_button" />
+
+            <TextView
+                android:id="@+id/media_button_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_volume_button"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_volume_button" />
+
+            <TextView
+                android:id="@+id/volume_button_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_exit_button"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_exit_button" />
+
+            <TextView
+                android:id="@+id/exit_button_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_landscape"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_allow_landscape" />
+
+            <TextView
+                android:id="@+id/landscape_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_home_mode"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_home_mode" />
+
+            <TextView
+                android:id="@+id/home_mode_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_contribute_plaza"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_contribute_plaza" />
+
+            <TextView
+                android:id="@+id/contribute_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_disable_back"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_disable_back" />
+
+            <TextView
+                android:id="@+id/disable_back_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_source" />
+
+        <LinearLayout
+            android:id="@+id/btn_start_url"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_start_url" />
+
+            <TextView
+                android:id="@+id/start_url_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_base_url"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_base_url" />
+
+            <TextView
+                android:id="@+id/base_url_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_vip_source"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_vip_source" />
+
+            <TextView
+                android:id="@+id/vip_source_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_load_chain"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_load_chain" />
+
+            <TextView
+                android:id="@+id/load_chain_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_sync" />
+
+        <LinearLayout
+            android:id="@+id/btn_cloud_sync"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_cloud_sync" />
+
+            <TextView
+                android:id="@+id/cloud_sync_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_sync_account"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/sync_account" />
+
+            <TextView
+                android:id="@+id/sync_account_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_sync_url"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_sync_url" />
+
+            <TextView
+                android:id="@+id/sync_url_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/settings_group_help" />
+
+        <LinearLayout
+            android:id="@+id/btn_feedback"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_feedback" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_announcement_history"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/announcement_history_entry" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_debug"
+            style="@style/NavRowStyle"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_debug" />
+
+            <TextView
+                android:id="@+id/debug_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/divider_after_debug"
+            style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_auto_update"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_auto_update" />
+
+            <TextView
+                android:id="@+id/auto_update_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_check_update"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/check_update" />
+
+            <TextView
+                android:id="@+id/about_version_text"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_version"
+            style="@style/NavRowStyle">
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/settings_about" />
+
+            <TextView
+                style="@style/NavRowValueStyle"
+                android:text="@string/settings_about_value" />
+        </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

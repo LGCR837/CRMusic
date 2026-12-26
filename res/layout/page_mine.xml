@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/pageBg"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/mine_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/nav_list_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nav_mine"
+            android:textSize="@dimen/text_size_page"
+            android:textColor="?attr/textPrimary"
+            android:textStyle="bold"
+            android:paddingLeft="@dimen/list_padding_h"
+            android:paddingRight="@dimen/list_padding_h"
+            android:paddingTop="20dp"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/mine_group_music" />
+
+        <LinearLayout
+            android:id="@+id/btn_history"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_history"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_history" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/play_history" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_favorites"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_favorites"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/heart_solid" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/favorites" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_playlists"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_playlists"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_playlist" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/mine_self_playlists" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_downloads"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_downloads"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_download" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/local_downloads" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_roam"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_roam"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_roam" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/roam" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/NavGroupStyle"
+            android:text="@string/mine_group_other" />
+
+        <LinearLayout
+            android:id="@+id/row_settings"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_settings"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_settings" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/mine_settings" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/row_about"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_about"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_info" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/mine_about" />
+
+            <TextView
+                android:id="@+id/about_version"
+                style="@style/NavRowValueStyle" />
+        </LinearLayout>
+
+        <View style="@style/NavRowDividerStyle" />
+
+        <LinearLayout
+            android:id="@+id/btn_quit_app"
+            style="@style/NavRowStyle">
+
+            <ImageView
+                android:id="@+id/icon_quit"
+                style="@style/NavRowIconStyle"
+                android:src="@drawable/ic_power" />
+
+            <TextView
+                style="@style/NavRowTextStyle"
+                android:text="@string/quit_app" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

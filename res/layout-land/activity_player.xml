@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:keepScreenOn="true"
+    android:background="?attr/pageBg">
+
+    <com.crmusic.legacy.widget.AmbientBackgroundView
+        android:id="@+id/ambient_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:id="@+id/player_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/page_display"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="52dp"
+                android:paddingBottom="8dp">
+
+                <com.crmusic.legacy.widget.RoundedImageView
+                    android:id="@+id/cover_image_large"
+                    android:layout_width="160dp"
+                    android:layout_height="160dp"
+                    android:scaleType="centerCrop"
+                    android:background="?attr/coverPlaceholderDrawable"
+                    android:focusable="true"
+                    android:clickable="false"
+                    android:focusableInTouchMode="false" />
+
+                <TextView
+                    android:id="@+id/song_title_large"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textSize="@dimen/text_size_title"
+                    android:textColor="?attr/textPrimary"
+                    android:textStyle="bold"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:layout_marginTop="@dimen/spacing_sm" />
+
+                <TextView
+                    android:id="@+id/song_artist_large"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textSize="@dimen/text_size_subtitle"
+                    android:textColor="?attr/textSecondary"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:layout_marginTop="@dimen/spacing_xs" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/play_controls_container"
+                    layout="@layout/layout_play_controls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <com.crmusic.legacy.widget.SwipeInterceptLayout
+                android:id="@+id/page_swipe_host"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:id="@+id/page_detail"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingTop="48dp"
+                    android:paddingBottom="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/song_title_detail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="@dimen/text_size_title"
+                            android:textColor="?attr/textPrimary"
+                            android:textStyle="bold"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingLeft="24dp"
+                            android:paddingRight="112dp"
+                            android:focusable="true"
+                            android:clickable="false"
+                            android:focusableInTouchMode="false" />
+
+                        <TextView
+                            android:id="@+id/song_artist_detail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="@dimen/text_size_subtitle"
+                            android:textColor="?attr/textSecondary"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingLeft="24dp"
+                            android:paddingRight="112dp"
+                            android:layout_marginTop="@dimen/spacing_xs" />
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1">
+
+                        <ScrollView
+                            android:id="@+id/lyrics_scroll"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scrollbars="none"
+                            android:clipToPadding="false"
+                            android:fadingEdge="none"
+                            android:overScrollMode="never">
+
+                            <com.crmusic.legacy.widget.WaveContainer
+                                android:id="@+id/lyrics_container"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:paddingTop="80dp"
+                                android:paddingBottom="80dp" />
+                        </ScrollView>
+
+                        <View
+                            android:id="@+id/lyrics_fade_top"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:background="?attr/lyricsFadeTopDrawable" />
+
+                        <View
+                            android:id="@+id/lyrics_fade_bottom"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_gravity="bottom"
+                            android:background="?attr/lyricsFadeBottomDrawable" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/page_queue"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingTop="48dp"
+                    android:paddingBottom="12dp"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingLeft="24dp"
+                        android:paddingRight="@dimen/spacing_sm">
+
+                        <TextView
+                            android:id="@+id/queue_song_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:textSize="@dimen/text_size_title"
+                            android:textColor="?attr/textPrimary"
+                            android:textStyle="bold"
+                            android:focusable="true"
+                            android:clickable="false"
+                            android:focusableInTouchMode="false" />
+
+                        <TextView
+                            android:id="@+id/queue_song_artist"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:textSize="@dimen/text_size_subtitle"
+                            android:textColor="?attr/textSecondary" />
+
+                        <TextView
+                            android:id="@+id/queue_song_meta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:textSize="@dimen/text_size_small"
+                            android:textColor="?attr/textSecondary" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginLeft="24dp"
+                        android:layout_marginRight="@dimen/spacing_sm"
+                        android:layout_marginTop="@dimen/spacing_sm"
+                        android:background="?attr/ripple" />
+
+                    <TextView
+                        android:id="@+id/queue_list_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="24dp"
+                        android:paddingRight="@dimen/spacing_sm"
+                        android:paddingTop="@dimen/spacing_sm"
+                        android:paddingBottom="@dimen/spacing_xs"
+                        android:text="@string/player_queue"
+                        android:textColor="?attr/textSecondary"
+                        android:textSize="@dimen/text_size_small" />
+
+                    <ListView
+                        android:id="@+id/queue_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:divider="@null"
+                        android:dividerHeight="0dp"
+                        android:scrollbarStyle="outsideOverlay"
+                        android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+                        android:scrollbarSize="3dp"
+                        android:clipToPadding="false"
+                        android:paddingBottom="@dimen/spacing_sm"
+                        android:listSelector="@drawable/list_selector"
+                        android:drawSelectorOnTop="true" />
+                </LinearLayout>
+            </com.crmusic.legacy.widget.SwipeInterceptLayout>
+        </LinearLayout>
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|left"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:layout_marginLeft="@dimen/spacing_sm"
+            android:background="?attr/backButtonTransitionDrawable"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="返回" />
+
+        <ImageView
+            android:id="@+id/btn_queue"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|right"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:layout_marginRight="120dp"
+            android:src="@drawable/ic_playlist"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="播放列表" />
+
+        <ImageView
+            android:id="@+id/btn_translate"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|right"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:layout_marginRight="84dp"
+            android:src="@drawable/translate"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:visibility="gone"
+            android:contentDescription="歌词翻译" />
+
+        <ImageView
+            android:id="@+id/btn_volume"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|right"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:layout_marginRight="48dp"
+            android:src="@drawable/volume"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="音量" />
+
+        <ImageView
+            android:id="@+id/btn_more"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|right"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:layout_marginRight="@dimen/spacing_sm"
+            android:src="@drawable/ellipsis_vertical"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="更多" />
+    </FrameLayout>
+</FrameLayout>

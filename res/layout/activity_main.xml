@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/pageBg"
+    android:fitsSystemWindows="true">
+
+    <com.crmusic.legacy.widget.SwipePager
+        android:id="@+id/swipe_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.crmusic.legacy.widget.SafeListView
+            android:id="@+id/plaza_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="?attr/pageBg"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:scrollbarStyle="outsideOverlay"
+            android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+            android:scrollbarSize="3dp"
+            android:fastScrollEnabled="false"
+            android:listSelector="?attr/divider"
+            android:clipToPadding="false"
+            android:paddingTop="@dimen/spacing_sm"
+            android:paddingBottom="@dimen/nav_list_padding" />
+
+        <include
+            android:id="@+id/page_mine"
+            layout="@layout/page_mine"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </com.crmusic.legacy.widget.SwipePager>
+
+    <include
+        layout="@layout/view_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height"
+        android:layout_gravity="bottom" />
+
+    <LinearLayout
+        android:id="@+id/now_playing_card"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/mini_player_height"
+        android:layout_gravity="bottom"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="@dimen/mini_player_bottom"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="?attr/miniPlayerDrawable"
+        android:paddingRight="4dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/now_playing_cover"
+            android:layout_width="@dimen/mini_player_height"
+            android:layout_height="@dimen/mini_player_height"
+            android:scaleType="centerCrop"
+            android:visibility="invisible" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingLeft="12dp">
+
+            <TextView
+                android:id="@+id/now_playing_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textSize="@dimen/text_size_list_title"
+                android:textColor="?attr/textPrimary"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/now_playing_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textSize="@dimen/text_size_list_sub"
+                android:textColor="?attr/textSecondary" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/mini_toggle"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:layout_marginRight="4dp"
+            android:paddingTop="17dp"
+            android:paddingBottom="17dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_pause" />
+    </LinearLayout>
+
+</FrameLayout>

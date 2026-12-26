@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_initial_hint">输入关键词，查找歌曲或歌单</string>
+    <string name="search_recent_title">最近搜索</string>
+    <string name="search_recent_delete">删除搜索记录：%1$s</string>
+    <string name="favorite_songs_empty_hint">还没有收藏的歌曲</string>
+    <string name="favorite_playlists_empty_hint">还没有收藏的歌单</string>
+    <string name="folder_list_empty_hint">点右上角加入本地文件夹</string>
+    <string name="folder_tracks_empty_hint">此文件夹没有可识别的歌曲</string>
+    <string name="folder_unavailable_hint">无法读取此文件夹</string>
+    <string name="playlists_empty_hint">点右上角「新建」创建歌单</string>
+    <string name="playlist_tracks_empty_hint">歌单里还没有歌曲</string>
+    <string name="playlist_tracks_unavailable_hint">暂时无法获取歌单曲目</string>
+    <string name="local_list_read_failed">读取列表失败，请重新进入</string>
+</resources>

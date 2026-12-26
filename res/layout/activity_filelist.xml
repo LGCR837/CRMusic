@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:background="?attr/pageBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/spacing_sm"
+        android:paddingRight="@dimen/activity_padding"
+        android:background="?attr/pageBg">
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/backButtonTransitionDrawable"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/view_all_files"
+            android:textSize="@dimen/text_size_title"
+            android:textColor="?attr/textPrimary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/file_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:scrollbarStyle="outsideOverlay"
+        android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+        android:scrollbarSize="3dp"
+        android:clipToPadding="false"
+        android:paddingTop="@dimen/spacing_sm"
+        android:paddingBottom="@dimen/spacing_sm"
+        android:listSelector="?attr/divider" />
+
+    <TextView
+        android:id="@+id/empty_text"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/no_downloads"
+        android:textColor="?attr/textSecondary"
+        android:textSize="@dimen/text_size_subtitle"
+        android:visibility="gone" />
+
+</LinearLayout>

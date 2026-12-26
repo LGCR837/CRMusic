@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:background="?attr/pageBg">
+
+    <include layout="@layout/view_title_bar_search" />
+
+    <include
+        android:id="@+id/tab_bar"
+        layout="@layout/view_tab_bar4" />
+
+    <com.crmusic.legacy.widget.SwipePager
+        android:id="@+id/favorites_pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/favorite_songs_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbarStyle="outsideOverlay"
+                android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+                android:scrollbarSize="3dp"
+                android:clipToPadding="false"
+                android:paddingTop="@dimen/spacing_sm"
+                android:paddingBottom="86dp"
+                android:listSelector="@drawable/list_selector"
+                android:drawSelectorOnTop="true" />
+
+            <include
+                android:id="@+id/empty_fav_songs"
+                layout="@layout/view_list_status_page" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/favorite_albums_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbarStyle="outsideOverlay"
+                android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+                android:scrollbarSize="3dp"
+                android:clipToPadding="false"
+                android:paddingTop="@dimen/spacing_sm"
+                android:paddingBottom="86dp"
+                android:listSelector="@drawable/list_selector"
+                android:drawSelectorOnTop="true" />
+
+            <include
+                android:id="@+id/empty_fav_albums"
+                layout="@layout/view_list_status_page" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/favorite_artists_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbarStyle="outsideOverlay"
+                android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+                android:scrollbarSize="3dp"
+                android:clipToPadding="false"
+                android:paddingTop="@dimen/spacing_sm"
+                android:paddingBottom="86dp"
+                android:listSelector="@drawable/list_selector"
+                android:drawSelectorOnTop="true" />
+
+            <include
+                android:id="@+id/empty_fav_artists"
+                layout="@layout/view_list_status_page" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/favorite_playlists_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbarStyle="outsideOverlay"
+                android:scrollbarThumbVertical="?attr/scrollbarThumbDrawable"
+                android:scrollbarSize="3dp"
+                android:clipToPadding="false"
+                android:paddingTop="@dimen/spacing_sm"
+                android:paddingBottom="86dp"
+                android:listSelector="@drawable/list_selector"
+                android:drawSelectorOnTop="true" />
+
+            <include
+                android:id="@+id/empty_fav_playlists"
+                layout="@layout/view_list_status_page" />
+        </FrameLayout>
+    </com.crmusic.legacy.widget.SwipePager>
+
+</LinearLayout>

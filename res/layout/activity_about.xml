@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:background="?attr/pageBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="8dp"
+        android:paddingRight="@dimen/list_padding_h"
+        android:background="?attr/pageBg">
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/backButtonTransitionDrawable"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:text="@string/about_title"
+            android:textSize="@dimen/text_size_page"
+            android:textColor="?attr/textPrimary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingTop="24dp"
+                android:paddingBottom="20dp">
+
+                <ImageView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:src="@drawable/ic_launcher"
+                    android:contentDescription="@string/about_app_name" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/about_app_name"
+                    android:textSize="@dimen/text_size_page"
+                    android:textColor="?attr/textPrimary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/about_version"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="@dimen/text_size_list_sub"
+                    android:textColor="?attr/textSecondary" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/NavGroupStyle"
+                android:text="@string/about_developer" />
+
+            <LinearLayout
+                android:id="@+id/row_author"
+                style="@style/NavRowStyle">
+
+                <TextView
+                    style="@style/NavRowTextStyle"
+                    android:text="@string/about_author_label" />
+
+                <TextView
+                    android:id="@+id/about_author_value"
+                    style="@style/NavRowValueStyle"
+                    android:text="@string/about_author" />
+            </LinearLayout>
+
+            <View style="@style/NavRowDividerStyle" />
+
+            <LinearLayout
+                android:id="@+id/row_site"
+                style="@style/NavRowStyle">
+
+                <TextView
+                    style="@style/NavRowTextStyle"
+                    android:text="@string/about_site" />
+
+                <TextView
+                    android:id="@+id/about_site_url"
+                    style="@style/NavRowValueStyle" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/NavGroupStyle"
+                android:text="@string/about_links" />
+
+            <LinearLayout
+                android:id="@+id/row_rainy_music"
+                style="@style/NavRowStyle">
+
+                <TextView
+                    style="@style/NavRowTextStyle"
+                    android:text="@string/about_rainy_music" />
+
+                <TextView
+                    android:id="@+id/about_rainy_url"
+                    style="@style/NavRowValueStyle" />
+            </LinearLayout>
+
+            <View style="@style/NavRowDividerStyle" />
+
+            <LinearLayout
+                android:id="@+id/row_nyplayer"
+                style="@style/NavRowStyle">
+
+                <TextView
+                    style="@style/NavRowTextStyle"
+                    android:text="@string/about_nyplayer" />
+
+                <TextView
+                    android:id="@+id/about_nyplayer_url"
+                    style="@style/NavRowValueStyle" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/NavGroupStyle"
+                android:text="@string/about_note" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/list_padding_h"
+                android:paddingRight="@dimen/list_padding_h"
+                android:paddingBottom="12dp"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/about_note_body"
+                android:textSize="@dimen/text_size_list_sub"
+                android:textColor="?attr/textSecondary" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="@dimen/list_padding_h"
+    android:paddingRight="@dimen/list_padding_h">
+
+    <ImageView
+        android:id="@+id/btn_exit"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="top|left"
+        android:src="@drawable/ic_back"
+        android:scaleType="centerInside"
+        android:padding="6dp"
+        android:visibility="gone"
+        android:contentDescription="@string/exit" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:id="@+id/logo_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/logo_text"
+                android:textSize="@dimen/text_size_logo"
+                android:textColor="?attr/textPrimary"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="@dimen/search_bar_height"
+                android:layout_weight="1"
+                android:layout_marginLeft="18dp"
+                android:background="?attr/searchBarDrawable">
+
+                <EditText
+                    android:id="@+id/search_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="@string/search_hint"
+                    style="@style/SearchBarStyle"
+                    android:background="@null"
+                    android:paddingLeft="18dp"
+                    android:paddingRight="46dp"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:maxLines="1" />
+
+                <ImageView
+                    android:id="@+id/search_button"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="center_vertical|right"
+                    android:src="@drawable/ic_search"
+                    android:scaleType="centerInside"
+                    android:padding="11dp"
+                    android:contentDescription="@string/search_button" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/plaza_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/plaza"
+            android:textSize="@dimen/text_size_list_sub"
+            android:textColor="?attr/textSecondary"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <LinearLayout
+            android:id="@+id/now_playing_classic_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="?attr/cardDrawable"
+            android:paddingLeft="@dimen/card_padding"
+            android:paddingRight="@dimen/card_padding"
+            android:paddingTop="@dimen/spacing_sm"
+            android:paddingBottom="@dimen/spacing_sm"
+            android:layout_marginBottom="@dimen/spacing_md"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/now_playing_classic_cover"
+                android:layout_width="@dimen/card_cover_size"
+                android:layout_height="@dimen/card_cover_size"
+                android:scaleType="centerCrop"
+                android:background="?attr/coverPlaceholderDrawable" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/card_padding"
+                android:paddingRight="@dimen/spacing_sm">
+
+                <TextView
+                    android:id="@+id/now_playing_classic_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_size_title"
+                    android:textColor="?attr/textPrimary"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/now_playing_classic_artist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_size_subtitle"
+                    android:textColor="?attr/textSecondary"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:layout_marginTop="@dimen/spacing_xs" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/loading_bar"
+            style="@android:style/Widget.ProgressBar.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/error_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="?attr/textSecondary"
+            android:textSize="@dimen/text_size_subtitle"
+            android:visibility="gone"
+            android:layout_marginTop="@dimen/spacing_md" />
+
+    </LinearLayout>
+
+</FrameLayout>

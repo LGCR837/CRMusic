@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.crmusic.legacy"
+    android:versionCode="36"
+    android:versionName="v6.5" >
+
+    <uses-sdk
+android:minSdkVersion="1"
+    android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="content" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSTALL_PACKAGE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".CrashRecorder"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:usesCleartextTraffic="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:theme="@style/AppTheme" >
+
+        <provider
+            android:name=".util.ApkProvider"
+            android:authorities="com.crmusic.legacy.apk"
+            android:exported="true" />
+
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="file" android:mimeType="audio/*" />
+                <data android:scheme="content" android:mimeType="audio/*" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="crmusic" android:host="song" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SearchActivity"
+            android:label="搜索"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden" />
+
+        <activity
+            android:name=".PlayerActivity"
+            android:label="播放"
+            android:screenOrientation="portrait"
+            android:launchMode="singleTop"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".HistoryActivity"
+            android:label="播放历史"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".PlaylistsActivity"
+            android:label="歌单"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".PlaylistTracksActivity"
+            android:label="歌单"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:label="关于"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".FavoritesActivity"
+            android:label="收藏列表"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:label="设置"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".DownloadActivity"
+            android:label="本地下载"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".FileListActivity"
+            android:label="所有文件"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ImportActivity"
+            android:label="导入音频"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".PlaylistDetailActivity"
+            android:label="歌单"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".AlbumDetailActivity"
+            android:label="专辑"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ArtistDetailActivity"
+            android:label="歌手"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ArtistSongsActivity"
+            android:label="热门歌曲"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ArtistAlbumsActivity"
+            android:label="全部专辑"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name=".player.MusicPlayerService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <service
+            android:name=".CacheCleanService"
+            android:exported="false"
+            android:process=":cleaner" />
+
+        <receiver
+            android:name=".player.NotificationCloseReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.crmusic.legacy.CLOSE_NOTIFICATION" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".player.NotificationToggleReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.crmusic.legacy.NOTIFICATION_TOGGLE" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

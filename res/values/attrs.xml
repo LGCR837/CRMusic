@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="pageBg" format="color" />
+    <attr name="cardBg" format="color" />
+    <attr name="inputBg" format="color" />
+    <attr name="hoverBg" format="color" />
+    <attr name="btnSecondaryBg" format="color" />
+    <attr name="accent" format="color" />
+    <attr name="accentDark" format="color" />
+    <attr name="accentPressed" format="color" />
+    <attr name="pressed" format="color" />
+    <attr name="ripple" format="color" />
+    <attr name="divider" format="color" />
+    <attr name="dividerUnderlay" format="color" />
+    <attr name="emphasis" format="color" />
+    <attr name="iconPlaceholder" format="color" />
+    <attr name="textPrimary" format="color" />
+    <attr name="textSecondary" format="color" />
+    <attr name="textHint" format="color" />
+    <attr name="controlBg" format="color" />
+
+    <attr name="groupHeaderBg" format="color" />
+
+    <attr name="listItemDrawable" format="reference" />
+    <attr name="cardDrawable" format="reference" />
+    <attr name="searchBarDrawable" format="reference" />
+    <attr name="buttonAccentDrawable" format="reference" />
+    <attr name="menuEntryDrawable" format="reference" />
+    <attr name="playerButtonTransitionDrawable" format="reference" />
+    <attr name="playerControlDrawable" format="reference" />
+    <attr name="progressDrawable" format="reference" />
+    <attr name="progressTrackDrawable" format="reference" />
+    <attr name="scrollbarThumbDrawable" format="reference" />
+    <attr name="coverPlaceholderDrawable" format="reference" />
+    <attr name="lyricsFadeTopDrawable" format="reference" />
+    <attr name="lyricsFadeBottomDrawable" format="reference" />
+    <attr name="backButtonTransitionDrawable" format="reference" />
+
+    <attr name="miniPlayerDrawable" format="reference" />
+</resources>

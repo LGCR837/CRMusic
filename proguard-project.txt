@@ -1,0 +1,37 @@
+-keepattributes SourceFile,LineNumberTable
+
+-keep public class * extends android.view.View {
+    public <init>(android.content.Context);
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+}
+
+-keepclassmembers enum * {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+-keep enum * {
+    *;
+}
+
+-allowaccessmodification
+-keepclassmembers class * {
+    static synthetic *** access$***(...);
+}
+-keepclassmembers class * {
+    synthetic <fields>;
+}
+
+-dontwarn com.crmusic.legacy.util.Api30Storage
+-dontwarn com.crmusic.legacy.player.Api33Receiver
+-dontwarn com.crmusic.legacy.player.Api26Notification
+-dontwarn com.crmusic.legacy.util.CutoutV30
+
+-dontwarn com.crmusic.legacy.util.PredictiveBackV33**
+-dontwarn com.crmusic.legacy.util.PredictiveBackV34**
+
+-keep class com.crmusic.legacy.util.PredictiveBack { *; }
+-keep class com.crmusic.legacy.util.PredictiveBackV33 { *; }
+-keep class com.crmusic.legacy.util.PredictiveBackV33$* { *; }
+-keep class com.crmusic.legacy.util.PredictiveBackV34 { *; }
+-keep class com.crmusic.legacy.util.PredictiveBackV34$* { *; }

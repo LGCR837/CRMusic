@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_padding">14dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_cover_size">48dp</dimen>
+    <dimen name="search_bar_height">44dp</dimen>
+    <dimen name="search_bar_radius">24dp</dimen>
+    <dimen name="button_radius">20dp</dimen>
+    <dimen name="player_cover_size">240dp</dimen>
+    <dimen name="player_control_height">48dp</dimen>
+    <dimen name="progress_height">4dp</dimen>
+    <dimen name="list_item_height">64dp</dimen>
+    <dimen name="activity_padding">16dp</dimen>
+    <dimen name="text_size_title">18sp</dimen>
+    <dimen name="text_size_subtitle">14sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_body">16sp</dimen>
+
+    <dimen name="text_size_list_title">15sp</dimen>
+    <dimen name="text_size_list_sub">12sp</dimen>
+    <dimen name="list_padding_h">20dp</dimen>
+    <dimen name="text_size_logo">24sp</dimen>
+    <dimen name="text_size_time">12sp</dimen>
+    <dimen name="play_button_size">40dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <dimen name="settings_group_height">24dp</dimen>
+
+    <dimen name="bottom_nav_height">52dp</dimen>
+
+    <dimen name="nav_list_padding">60dp</dimen>
+
+    <dimen name="mini_player_height">56dp</dimen>
+    <dimen name="mini_player_margin">10dp</dimen>
+
+    <dimen name="mini_player_margin_page">18dp</dimen>
+    <dimen name="mini_player_bottom">62dp</dimen>
+
+    <dimen name="mini_player_top">56dp</dimen>
+    <dimen name="text_size_nav">15sp</dimen>
+
+    <dimen name="text_size_page">22sp</dimen>
+</resources>

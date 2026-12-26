@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/list_item_height"
+    android:orientation="vertical"
+    android:background="?attr/listItemDrawable"
+    android:paddingLeft="@dimen/list_padding_h"
+    android:paddingRight="@dimen/list_padding_h"
+    android:paddingTop="@dimen/spacing_sm"
+    android:paddingBottom="@dimen/spacing_sm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <com.crmusic.legacy.widget.RoundedImageView
+            android:id="@+id/cover_image"
+            android:layout_width="@dimen/card_cover_size"
+            android:layout_height="@dimen/card_cover_size"
+            android:scaleType="centerCrop"
+            android:background="?attr/coverPlaceholderDrawable" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/spacing_md"
+            android:paddingRight="@dimen/spacing_sm">
+
+            <TextView
+                android:id="@+id/song_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_list_title"
+                android:textColor="?attr/textPrimary"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/song_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_list_sub"
+                android:textColor="?attr/textSecondary"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/status_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_list_sub"
+                android:textColor="#FFB74D"
+                android:visibility="gone"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="right"
+        android:layout_marginTop="@dimen/spacing_xs">
+
+        <TextView
+            android:id="@+id/btn_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/still_play"
+            android:textSize="@dimen/text_size_list_sub"
+            android:textColor="?attr/textPrimary"
+            android:paddingLeft="@dimen/spacing_md"
+            android:paddingRight="@dimen/spacing_md"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/btn_re_download"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/re_download"
+            android:textSize="@dimen/text_size_list_sub"
+            android:textColor="?attr/textPrimary"
+            android:paddingLeft="@dimen/spacing_md"
+            android:paddingRight="@dimen/spacing_md"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/btn_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/delete_local"
+            android:textSize="@dimen/text_size_list_sub"
+            android:textColor="#E57373"
+            android:paddingLeft="@dimen/spacing_md"
+            android:paddingRight="@dimen/spacing_md"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</LinearLayout>

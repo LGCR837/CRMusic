@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?attr/playerControlDrawable"
+    android:paddingTop="@dimen/spacing_sm"
+    android:paddingBottom="@dimen/spacing_sm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/spacing_sm"
+        android:paddingRight="@dimen/spacing_sm">
+
+        <TextView
+            android:id="@+id/time_current"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textSize="@dimen/text_size_time"
+            android:textColor="?attr/textSecondary" />
+
+        <SeekBar
+            android:id="@+id/progress_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="@dimen/spacing_sm"
+            android:layout_marginRight="@dimen/spacing_sm"
+            android:progressDrawable="?attr/progressTrackDrawable"
+            android:thumb="@drawable/progress_thumb"
+            android:paddingLeft="0dp"
+            android:paddingRight="0dp" />
+
+        <TextView
+            android:id="@+id/time_total"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textSize="@dimen/text_size_time"
+            android:textColor="?attr/textSecondary" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/spacing_sm">
+
+        <ImageView
+            android:id="@+id/btn_repeat"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:src="@drawable/repeat"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            android:layout_marginRight="@dimen/spacing_md"
+            android:contentDescription="单曲循环" />
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_previous"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:background="?attr/playerButtonTransitionDrawable"
+            android:src="@drawable/ic_prev"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            android:contentDescription="@string/previous" />
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_play_pause"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:layout_marginLeft="@dimen/spacing_lg"
+            android:layout_marginRight="@dimen/spacing_lg"
+            android:background="?attr/playerButtonTransitionDrawable"
+            android:src="@drawable/ic_play"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            android:contentDescription="@string/play" />
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_next"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:background="?attr/playerButtonTransitionDrawable"
+            android:src="@drawable/ic_next"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            android:contentDescription="@string/next" />
+
+        <ImageView
+            android:id="@+id/btn_heart"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:src="@drawable/heart"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            android:layout_marginLeft="@dimen/spacing_md"
+            android:contentDescription="收藏" />
+    </LinearLayout>
+
+</LinearLayout>

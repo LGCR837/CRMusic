@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:background="?attr/pageBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/spacing_sm"
+        android:paddingRight="@dimen/activity_padding"
+        android:background="?attr/pageBg">
+
+        <com.crmusic.legacy.widget.TransitionButton
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/backButtonTransitionDrawable"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/import_audio"
+            android:textSize="@dimen/text_size_title"
+            android:textColor="?attr/textPrimary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="@dimen/activity_padding">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/import_audio_file"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textColor="?attr/textSecondary"
+                android:layout_marginBottom="@dimen/spacing_xs" />
+
+            <LinearLayout
+                android:id="@+id/audio_picker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="?attr/cardDrawable"
+                android:padding="@dimen/card_padding"
+                android:layout_marginBottom="@dimen/spacing_md">
+
+                <TextView
+                    android:id="@+id/audio_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/no_file_selected"
+                    android:textSize="@dimen/text_size_body"
+                    android:textColor="?attr/textPrimary"
+                    android:singleLine="true"
+                    android:ellipsize="middle" />
+
+                <TextView
+                    android:id="@+id/audio_select"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_file"
+                    android:textSize="@dimen/text_size_small"
+                    android:textColor="?attr/textPrimary"
+                    android:paddingLeft="@dimen/spacing_md" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/import_cover_file"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textColor="?attr/textSecondary"
+                android:layout_marginBottom="@dimen/spacing_xs" />
+
+            <LinearLayout
+                android:id="@+id/cover_picker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="?attr/cardDrawable"
+                android:padding="@dimen/card_padding"
+                android:layout_marginBottom="@dimen/spacing_md">
+
+                <TextView
+                    android:id="@+id/cover_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/no_file_selected"
+                    android:textSize="@dimen/text_size_body"
+                    android:textColor="?attr/textPrimary"
+                    android:singleLine="true"
+                    android:ellipsize="middle" />
+
+                <TextView
+                    android:id="@+id/cover_select"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_file"
+                    android:textSize="@dimen/text_size_small"
+                    android:textColor="?attr/textPrimary"
+                    android:paddingLeft="@dimen/spacing_md" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/import_lyrics_file"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textColor="?attr/textSecondary"
+                android:layout_marginBottom="@dimen/spacing_xs" />
+
+            <LinearLayout
+                android:id="@+id/lyrics_picker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="?attr/cardDrawable"
+                android:padding="@dimen/card_padding"
+                android:layout_marginBottom="@dimen/spacing_md">
+
+                <TextView
+                    android:id="@+id/lyrics_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/no_file_selected"
+                    android:textSize="@dimen/text_size_body"
+                    android:textColor="?attr/textPrimary"
+                    android:singleLine="true"
+                    android:ellipsize="middle" />
+
+                <TextView
+                    android:id="@+id/lyrics_select"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_file"
+                    android:textSize="@dimen/text_size_small"
+                    android:textColor="?attr/textPrimary"
+                    android:paddingLeft="@dimen/spacing_md" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/song_name_label"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textColor="?attr/textSecondary"
+                android:layout_marginBottom="@dimen/spacing_xs" />
+
+            <EditText
+                android:id="@+id/input_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/cardDrawable"
+                android:padding="@dimen/card_padding"
+                android:hint="@string/song_name_hint"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="?attr/textPrimary"
+                android:singleLine="true"
+                android:layout_marginBottom="@dimen/spacing_md" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/artist_name_label"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textColor="?attr/textSecondary"
+                android:layout_marginBottom="@dimen/spacing_xs" />
+
+            <EditText
+                android:id="@+id/input_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/cardDrawable"
+                android:padding="@dimen/card_padding"
+                android:hint="@string/artist_name_hint"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="?attr/textPrimary"
+                android:singleLine="true"
+                android:layout_marginBottom="@dimen/spacing_xl" />
+
+            <Button
+                android:id="@+id/btn_import"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/confirm_import"
+                android:textSize="@dimen/text_size_body"
+                android:background="?attr/buttonAccentDrawable"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

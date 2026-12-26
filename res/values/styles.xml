@@ -1,0 +1,593 @@
+<resources>
+
+    <style name="AppBaseTheme" parent="@android:style/Theme.Light">
+        <item name="android:windowBackground">@color/warm_page_bg</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:textColorPrimary">@color/warm_text_primary</item>
+        <item name="android:textColorSecondary">@color/warm_text_secondary</item>
+        <item name="android:textColorHint">@color/warm_text_hint</item>
+        <item name="android:colorBackground">@color/warm_page_bg</item>
+        <item name="android:divider">@color/warm_divider</item>
+        <item name="android:dividerHeight">1dp</item>
+        <item name="android:scrollbarThumbVertical">@color/warm_accent</item>
+        <item name="android:progressBarStyleHorizontal">@style/ProgressStyle</item>
+
+        <item name="android:overScrollMode">never</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+        <item name="pageBg">@color/warm_page_bg</item>
+        <item name="cardBg">@color/warm_card</item>
+        <item name="inputBg">@color/warm_input</item>
+        <item name="hoverBg">@color/warm_hover</item>
+        <item name="btnSecondaryBg">@color/warm_btn_secondary</item>
+        <item name="accent">@color/warm_accent</item>
+        <item name="accentDark">@color/warm_accent_dark</item>
+        <item name="accentPressed">@color/warm_accent_pressed</item>
+        <item name="pressed">@color/warm_pressed</item>
+        <item name="ripple">@color/warm_ripple</item>
+        <item name="divider">@color/warm_divider</item>
+        <item name="dividerUnderlay">@color/warm_divider_underlay</item>
+        <item name="emphasis">@color/warm_emphasis</item>
+        <item name="iconPlaceholder">@color/warm_icon_placeholder</item>
+        <item name="textPrimary">@color/warm_text_primary</item>
+        <item name="textSecondary">@color/warm_text_secondary</item>
+        <item name="textHint">@color/warm_text_hint</item>
+        <item name="controlBg">@color/warm_control_bg</item>
+        <item name="listItemDrawable">@drawable/ph_list_item</item>
+        <item name="cardDrawable">@drawable/ph_card</item>
+        <item name="searchBarDrawable">@drawable/ph_search_bar</item>
+        <item name="buttonAccentDrawable">@drawable/ph_button_accent</item>
+        <item name="menuEntryDrawable">@drawable/ph_menu_entry</item>
+        <item name="playerButtonTransitionDrawable">@drawable/ph_player_button_transition</item>
+        <item name="playerControlDrawable">@drawable/player_control_background</item>
+        <item name="progressDrawable">@drawable/ph_progress</item>
+        <item name="progressTrackDrawable">@drawable/ph_progress_track</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb</item>
+        <item name="coverPlaceholderDrawable">@drawable/ph_cover_placeholder</item>
+        <item name="lyricsFadeTopDrawable">@drawable/ph_lyrics_fade_top</item>
+        <item name="lyricsFadeBottomDrawable">@drawable/ph_lyrics_fade_bottom</item>
+        <item name="backButtonTransitionDrawable">@drawable/ph_back_button_transition</item>
+        <item name="miniPlayerDrawable">@drawable/ph_mini_player</item>
+    </style>
+
+    <style name="AppTheme" parent="AppBaseTheme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="AppTheme.Dark" parent="AppTheme">
+        <item name="android:windowBackground">@color/dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</item>
+        <item name="android:textColorHint">@color/dark_text_hint</item>
+        <item name="android:colorBackground">@color/dark_page_bg</item>
+        <item name="android:divider">@color/dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/dark_page_bg</item>
+        <item name="cardBg">@color/dark_card</item>
+        <item name="inputBg">@color/dark_input</item>
+        <item name="hoverBg">@color/dark_hover</item>
+        <item name="btnSecondaryBg">@color/dark_btn_secondary</item>
+        <item name="accent">@color/dark_accent</item>
+        <item name="accentDark">@color/dark_accent_dark</item>
+        <item name="accentPressed">@color/dark_accent_pressed</item>
+        <item name="pressed">@color/dark_pressed</item>
+        <item name="ripple">@color/dark_ripple</item>
+        <item name="divider">@color/dark_divider</item>
+        <item name="dividerUnderlay">@color/dark_divider_underlay</item>
+        <item name="emphasis">@color/dark_emphasis</item>
+        <item name="iconPlaceholder">@color/dark_icon_placeholder</item>
+        <item name="textPrimary">@color/dark_text_primary</item>
+        <item name="textSecondary">@color/dark_text_secondary</item>
+        <item name="textHint">@color/dark_text_hint</item>
+        <item name="controlBg">@color/dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_dark</item>
+    </style>
+
+    <style name="AppTheme.Green" parent="AppTheme">
+        <item name="android:windowBackground">@color/green_page_bg</item>
+        <item name="android:textColorPrimary">@color/green_text_primary</item>
+        <item name="android:textColorSecondary">@color/green_text_secondary</item>
+        <item name="android:textColorHint">@color/green_text_hint</item>
+        <item name="android:colorBackground">@color/green_page_bg</item>
+        <item name="android:divider">@color/green_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/green_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/green_page_bg</item>
+        <item name="cardBg">@color/green_card</item>
+        <item name="inputBg">@color/green_input</item>
+        <item name="hoverBg">@color/green_hover</item>
+        <item name="btnSecondaryBg">@color/green_btn_secondary</item>
+        <item name="accent">@color/green_accent</item>
+        <item name="accentDark">@color/green_accent_dark</item>
+        <item name="accentPressed">@color/green_accent_pressed</item>
+        <item name="pressed">@color/green_pressed</item>
+        <item name="ripple">@color/green_ripple</item>
+        <item name="divider">@color/green_divider</item>
+        <item name="dividerUnderlay">@color/green_divider_underlay</item>
+        <item name="emphasis">@color/green_emphasis</item>
+        <item name="iconPlaceholder">@color/green_icon_placeholder</item>
+        <item name="textPrimary">@color/green_text_primary</item>
+        <item name="textSecondary">@color/green_text_secondary</item>
+        <item name="textHint">@color/green_text_hint</item>
+        <item name="controlBg">@color/green_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_green</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_green</item>
+    </style>
+
+    <style name="AppTheme.GreenDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/green_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/green_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/green_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/green_dark_text_hint</item>
+        <item name="android:colorBackground">@color/green_dark_page_bg</item>
+        <item name="android:divider">@color/green_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/green_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/green_dark_page_bg</item>
+        <item name="cardBg">@color/green_dark_card</item>
+        <item name="inputBg">@color/green_dark_input</item>
+        <item name="hoverBg">@color/green_dark_hover</item>
+        <item name="btnSecondaryBg">@color/green_dark_btn_secondary</item>
+        <item name="accent">@color/green_dark_accent</item>
+        <item name="accentDark">@color/green_dark_accent_dark</item>
+        <item name="accentPressed">@color/green_dark_accent_pressed</item>
+        <item name="pressed">@color/green_dark_pressed</item>
+        <item name="ripple">@color/green_dark_ripple</item>
+        <item name="divider">@color/green_dark_divider</item>
+        <item name="dividerUnderlay">@color/green_dark_divider_underlay</item>
+        <item name="emphasis">@color/green_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/green_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/green_dark_text_primary</item>
+        <item name="textSecondary">@color/green_dark_text_secondary</item>
+        <item name="textHint">@color/green_dark_text_hint</item>
+        <item name="controlBg">@color/green_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_green_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_green_dark</item>
+    </style>
+
+    <style name="AppTheme.Blue" parent="AppTheme">
+        <item name="android:windowBackground">@color/blue_page_bg</item>
+        <item name="android:textColorPrimary">@color/blue_text_primary</item>
+        <item name="android:textColorSecondary">@color/blue_text_secondary</item>
+        <item name="android:textColorHint">@color/blue_text_hint</item>
+        <item name="android:colorBackground">@color/blue_page_bg</item>
+        <item name="android:divider">@color/blue_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/blue_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/blue_page_bg</item>
+        <item name="cardBg">@color/blue_card</item>
+        <item name="inputBg">@color/blue_input</item>
+        <item name="hoverBg">@color/blue_hover</item>
+        <item name="btnSecondaryBg">@color/blue_btn_secondary</item>
+        <item name="accent">@color/blue_accent</item>
+        <item name="accentDark">@color/blue_accent_dark</item>
+        <item name="accentPressed">@color/blue_accent_pressed</item>
+        <item name="pressed">@color/blue_pressed</item>
+        <item name="ripple">@color/blue_ripple</item>
+        <item name="divider">@color/blue_divider</item>
+        <item name="dividerUnderlay">@color/blue_divider_underlay</item>
+        <item name="emphasis">@color/blue_emphasis</item>
+        <item name="iconPlaceholder">@color/blue_icon_placeholder</item>
+        <item name="textPrimary">@color/blue_text_primary</item>
+        <item name="textSecondary">@color/blue_text_secondary</item>
+        <item name="textHint">@color/blue_text_hint</item>
+        <item name="controlBg">@color/blue_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_blue</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_blue</item>
+    </style>
+
+    <style name="AppTheme.BlueDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/blue_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/blue_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/blue_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/blue_dark_text_hint</item>
+        <item name="android:colorBackground">@color/blue_dark_page_bg</item>
+        <item name="android:divider">@color/blue_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/blue_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/blue_dark_page_bg</item>
+        <item name="cardBg">@color/blue_dark_card</item>
+        <item name="inputBg">@color/blue_dark_input</item>
+        <item name="hoverBg">@color/blue_dark_hover</item>
+        <item name="btnSecondaryBg">@color/blue_dark_btn_secondary</item>
+        <item name="accent">@color/blue_dark_accent</item>
+        <item name="accentDark">@color/blue_dark_accent_dark</item>
+        <item name="accentPressed">@color/blue_dark_accent_pressed</item>
+        <item name="pressed">@color/blue_dark_pressed</item>
+        <item name="ripple">@color/blue_dark_ripple</item>
+        <item name="divider">@color/blue_dark_divider</item>
+        <item name="dividerUnderlay">@color/blue_dark_divider_underlay</item>
+        <item name="emphasis">@color/blue_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/blue_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/blue_dark_text_primary</item>
+        <item name="textSecondary">@color/blue_dark_text_secondary</item>
+        <item name="textHint">@color/blue_dark_text_hint</item>
+        <item name="controlBg">@color/blue_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_blue_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_blue_dark</item>
+    </style>
+
+    <style name="AppTheme.Pink" parent="AppTheme">
+        <item name="android:windowBackground">@color/pink_page_bg</item>
+        <item name="android:textColorPrimary">@color/pink_text_primary</item>
+        <item name="android:textColorSecondary">@color/pink_text_secondary</item>
+        <item name="android:textColorHint">@color/pink_text_hint</item>
+        <item name="android:colorBackground">@color/pink_page_bg</item>
+        <item name="android:divider">@color/pink_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/pink_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/pink_page_bg</item>
+        <item name="cardBg">@color/pink_card</item>
+        <item name="inputBg">@color/pink_input</item>
+        <item name="hoverBg">@color/pink_hover</item>
+        <item name="btnSecondaryBg">@color/pink_btn_secondary</item>
+        <item name="accent">@color/pink_accent</item>
+        <item name="accentDark">@color/pink_accent_dark</item>
+        <item name="accentPressed">@color/pink_accent_pressed</item>
+        <item name="pressed">@color/pink_pressed</item>
+        <item name="ripple">@color/pink_ripple</item>
+        <item name="divider">@color/pink_divider</item>
+        <item name="dividerUnderlay">@color/pink_divider_underlay</item>
+        <item name="emphasis">@color/pink_emphasis</item>
+        <item name="iconPlaceholder">@color/pink_icon_placeholder</item>
+        <item name="textPrimary">@color/pink_text_primary</item>
+        <item name="textSecondary">@color/pink_text_secondary</item>
+        <item name="textHint">@color/pink_text_hint</item>
+        <item name="controlBg">@color/pink_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_pink</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_pink</item>
+    </style>
+
+    <style name="AppTheme.PinkDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/pink_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/pink_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/pink_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/pink_dark_text_hint</item>
+        <item name="android:colorBackground">@color/pink_dark_page_bg</item>
+        <item name="android:divider">@color/pink_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/pink_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/pink_dark_page_bg</item>
+        <item name="cardBg">@color/pink_dark_card</item>
+        <item name="inputBg">@color/pink_dark_input</item>
+        <item name="hoverBg">@color/pink_dark_hover</item>
+        <item name="btnSecondaryBg">@color/pink_dark_btn_secondary</item>
+        <item name="accent">@color/pink_dark_accent</item>
+        <item name="accentDark">@color/pink_dark_accent_dark</item>
+        <item name="accentPressed">@color/pink_dark_accent_pressed</item>
+        <item name="pressed">@color/pink_dark_pressed</item>
+        <item name="ripple">@color/pink_dark_ripple</item>
+        <item name="divider">@color/pink_dark_divider</item>
+        <item name="dividerUnderlay">@color/pink_dark_divider_underlay</item>
+        <item name="emphasis">@color/pink_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/pink_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/pink_dark_text_primary</item>
+        <item name="textSecondary">@color/pink_dark_text_secondary</item>
+        <item name="textHint">@color/pink_dark_text_hint</item>
+        <item name="controlBg">@color/pink_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_pink_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_pink_dark</item>
+    </style>
+
+    <style name="AppTheme.Neutral" parent="AppTheme">
+        <item name="android:windowBackground">@color/neutral_page_bg</item>
+        <item name="android:textColorPrimary">@color/neutral_text_primary</item>
+        <item name="android:textColorSecondary">@color/neutral_text_secondary</item>
+        <item name="android:textColorHint">@color/neutral_text_hint</item>
+        <item name="android:colorBackground">@color/neutral_page_bg</item>
+        <item name="android:divider">@color/neutral_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/neutral_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/neutral_page_bg</item>
+        <item name="cardBg">@color/neutral_card</item>
+        <item name="inputBg">@color/neutral_input</item>
+        <item name="hoverBg">@color/neutral_hover</item>
+        <item name="btnSecondaryBg">@color/neutral_btn_secondary</item>
+        <item name="accent">@color/neutral_accent</item>
+        <item name="accentDark">@color/neutral_accent_dark</item>
+        <item name="accentPressed">@color/neutral_accent_pressed</item>
+        <item name="pressed">@color/neutral_pressed</item>
+        <item name="ripple">@color/neutral_ripple</item>
+        <item name="divider">@color/neutral_divider</item>
+        <item name="dividerUnderlay">@color/neutral_divider_underlay</item>
+        <item name="emphasis">@color/neutral_emphasis</item>
+        <item name="iconPlaceholder">@color/neutral_icon_placeholder</item>
+        <item name="textPrimary">@color/neutral_text_primary</item>
+        <item name="textSecondary">@color/neutral_text_secondary</item>
+        <item name="textHint">@color/neutral_text_hint</item>
+        <item name="controlBg">@color/neutral_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_bw</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_bw</item>
+    </style>
+
+    <style name="AppTheme.NeutralDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/neutral_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/neutral_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/neutral_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/neutral_dark_text_hint</item>
+        <item name="android:colorBackground">@color/neutral_dark_page_bg</item>
+        <item name="android:divider">@color/neutral_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/neutral_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/neutral_dark_page_bg</item>
+        <item name="cardBg">@color/neutral_dark_card</item>
+        <item name="inputBg">@color/neutral_dark_input</item>
+        <item name="hoverBg">@color/neutral_dark_hover</item>
+        <item name="btnSecondaryBg">@color/neutral_dark_btn_secondary</item>
+        <item name="accent">@color/neutral_dark_accent</item>
+        <item name="accentDark">@color/neutral_dark_accent_dark</item>
+        <item name="accentPressed">@color/neutral_dark_accent_pressed</item>
+        <item name="pressed">@color/neutral_dark_pressed</item>
+        <item name="ripple">@color/neutral_dark_ripple</item>
+        <item name="divider">@color/neutral_dark_divider</item>
+        <item name="dividerUnderlay">@color/neutral_dark_divider_underlay</item>
+        <item name="emphasis">@color/neutral_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/neutral_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/neutral_dark_text_primary</item>
+        <item name="textSecondary">@color/neutral_dark_text_secondary</item>
+        <item name="textHint">@color/neutral_dark_text_hint</item>
+        <item name="controlBg">@color/neutral_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_bw_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_bw_dark</item>
+    </style>
+
+    <style name="AppTheme.Soft" parent="AppTheme">
+        <item name="android:windowBackground">@color/soft_page_bg</item>
+        <item name="android:textColorPrimary">@color/soft_text_primary</item>
+        <item name="android:textColorSecondary">@color/soft_text_secondary</item>
+        <item name="android:textColorHint">@color/soft_text_hint</item>
+        <item name="android:colorBackground">@color/soft_page_bg</item>
+        <item name="android:divider">@color/soft_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/soft_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/soft_page_bg</item>
+        <item name="cardBg">@color/soft_card</item>
+        <item name="inputBg">@color/soft_input</item>
+        <item name="hoverBg">@color/soft_hover</item>
+        <item name="btnSecondaryBg">@color/soft_btn_secondary</item>
+        <item name="accent">@color/soft_accent</item>
+        <item name="accentDark">@color/soft_accent_dark</item>
+        <item name="accentPressed">@color/soft_accent_pressed</item>
+        <item name="pressed">@color/soft_pressed</item>
+        <item name="ripple">@color/soft_ripple</item>
+        <item name="divider">@color/soft_divider</item>
+        <item name="dividerUnderlay">@color/soft_divider_underlay</item>
+        <item name="emphasis">@color/soft_emphasis</item>
+        <item name="iconPlaceholder">@color/soft_icon_placeholder</item>
+        <item name="textPrimary">@color/soft_text_primary</item>
+        <item name="textSecondary">@color/soft_text_secondary</item>
+        <item name="textHint">@color/soft_text_hint</item>
+        <item name="controlBg">@color/soft_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_soft</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_soft</item>
+    </style>
+
+    <style name="AppTheme.SoftDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/soft_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/soft_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/soft_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/soft_dark_text_hint</item>
+        <item name="android:colorBackground">@color/soft_dark_page_bg</item>
+        <item name="android:divider">@color/soft_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/soft_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/soft_dark_page_bg</item>
+        <item name="cardBg">@color/soft_dark_card</item>
+        <item name="inputBg">@color/soft_dark_input</item>
+        <item name="hoverBg">@color/soft_dark_hover</item>
+        <item name="btnSecondaryBg">@color/soft_dark_btn_secondary</item>
+        <item name="accent">@color/soft_dark_accent</item>
+        <item name="accentDark">@color/soft_dark_accent_dark</item>
+        <item name="accentPressed">@color/soft_dark_accent_pressed</item>
+        <item name="pressed">@color/soft_dark_pressed</item>
+        <item name="ripple">@color/soft_dark_ripple</item>
+        <item name="divider">@color/soft_dark_divider</item>
+        <item name="dividerUnderlay">@color/soft_dark_divider_underlay</item>
+        <item name="emphasis">@color/soft_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/soft_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/soft_dark_text_primary</item>
+        <item name="textSecondary">@color/soft_dark_text_secondary</item>
+        <item name="textHint">@color/soft_dark_text_hint</item>
+        <item name="controlBg">@color/soft_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_soft_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_soft_dark</item>
+    </style>
+
+    <style name="AppTheme.Coffee" parent="AppTheme">
+        <item name="android:windowBackground">@color/coffee_page_bg</item>
+        <item name="android:textColorPrimary">@color/coffee_text_primary</item>
+        <item name="android:textColorSecondary">@color/coffee_text_secondary</item>
+        <item name="android:textColorHint">@color/coffee_text_hint</item>
+        <item name="android:colorBackground">@color/coffee_page_bg</item>
+        <item name="android:divider">@color/coffee_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/coffee_accent</item>
+        <item name="groupHeaderBg">@color/group_header_light</item>
+
+        <item name="pageBg">@color/coffee_page_bg</item>
+        <item name="cardBg">@color/coffee_card</item>
+        <item name="inputBg">@color/coffee_input</item>
+        <item name="hoverBg">@color/coffee_hover</item>
+        <item name="btnSecondaryBg">@color/coffee_btn_secondary</item>
+        <item name="accent">@color/coffee_accent</item>
+        <item name="accentDark">@color/coffee_accent_dark</item>
+        <item name="accentPressed">@color/coffee_accent_pressed</item>
+        <item name="pressed">@color/coffee_pressed</item>
+        <item name="ripple">@color/coffee_ripple</item>
+        <item name="divider">@color/coffee_divider</item>
+        <item name="dividerUnderlay">@color/coffee_divider_underlay</item>
+        <item name="emphasis">@color/coffee_emphasis</item>
+        <item name="iconPlaceholder">@color/coffee_icon_placeholder</item>
+        <item name="textPrimary">@color/coffee_text_primary</item>
+        <item name="textSecondary">@color/coffee_text_secondary</item>
+        <item name="textHint">@color/coffee_text_hint</item>
+        <item name="controlBg">@color/coffee_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_coffee</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_coffee</item>
+    </style>
+
+    <style name="AppTheme.CoffeeDark" parent="AppTheme">
+        <item name="android:windowBackground">@color/coffee_dark_page_bg</item>
+        <item name="android:textColorPrimary">@color/coffee_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/coffee_dark_text_secondary</item>
+        <item name="android:textColorHint">@color/coffee_dark_text_hint</item>
+        <item name="android:colorBackground">@color/coffee_dark_page_bg</item>
+        <item name="android:divider">@color/coffee_dark_divider</item>
+        <item name="android:scrollbarThumbVertical">@color/coffee_dark_accent</item>
+        <item name="android:alertDialogTheme">@style/NativeDarkDialog</item>
+        <item name="android:dialogTheme">@style/NativeDarkDialog</item>
+        <item name="groupHeaderBg">@color/group_header_dark</item>
+
+        <item name="pageBg">@color/coffee_dark_page_bg</item>
+        <item name="cardBg">@color/coffee_dark_card</item>
+        <item name="inputBg">@color/coffee_dark_input</item>
+        <item name="hoverBg">@color/coffee_dark_hover</item>
+        <item name="btnSecondaryBg">@color/coffee_dark_btn_secondary</item>
+        <item name="accent">@color/coffee_dark_accent</item>
+        <item name="accentDark">@color/coffee_dark_accent_dark</item>
+        <item name="accentPressed">@color/coffee_dark_accent_pressed</item>
+        <item name="pressed">@color/coffee_dark_pressed</item>
+        <item name="ripple">@color/coffee_dark_ripple</item>
+        <item name="divider">@color/coffee_dark_divider</item>
+        <item name="dividerUnderlay">@color/coffee_dark_divider_underlay</item>
+        <item name="emphasis">@color/coffee_dark_emphasis</item>
+        <item name="iconPlaceholder">@color/coffee_dark_icon_placeholder</item>
+        <item name="textPrimary">@color/coffee_dark_text_primary</item>
+        <item name="textSecondary">@color/coffee_dark_text_secondary</item>
+        <item name="textHint">@color/coffee_dark_text_hint</item>
+        <item name="controlBg">@color/coffee_dark_control_bg</item>
+
+        <item name="playerControlDrawable">@drawable/player_control_background_coffee_dark</item>
+        <item name="scrollbarThumbDrawable">@drawable/scrollbar_thumb_coffee_dark</item>
+    </style>
+
+    <style name="AppTheme.Plain" parent="AppTheme.Neutral" />
+    <style name="AppTheme.Black" parent="AppTheme.NeutralDark" />
+    <style name="AppTheme.Bw" parent="AppTheme.Neutral" />
+    <style name="AppTheme.BwDark" parent="AppTheme.NeutralDark" />
+    <style name="AppTheme.OledLight" parent="AppTheme.Neutral" />
+    <style name="AppTheme.OledDark" parent="AppTheme.NeutralDark" />
+
+    <style name="ProgressStyle" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">?attr/progressDrawable</item>
+        <item name="android:minHeight">4dp</item>
+        <item name="android:maxHeight">4dp</item>
+    </style>
+
+    <style name="SearchBarStyle">
+        <item name="android:minHeight">@dimen/search_bar_height</item>
+        <item name="android:textSize">@dimen/text_size_subtitle</item>
+        <item name="android:textColor">?attr/textPrimary</item>
+        <item name="android:textColorHint">?attr/textHint</item>
+
+        <item name="android:maxLines">1</item>
+        <item name="android:scrollHorizontally">true</item>
+        <item name="android:imeOptions">actionSearch</item>
+        <item name="android:inputType">text</item>
+        <item name="android:textCursorDrawable">?attr/scrollbarThumbDrawable</item>
+    </style>
+
+    <style name="MenuEntryStyle">
+        <item name="android:background">?attr/menuEntryDrawable</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="NativeDarkDialog" parent="@*android:style/Theme.Dialog">
+        <item name="android:listChoiceIndicatorSingle">@drawable/dialog_radio</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/dialog_check</item>
+    </style>
+
+    <style name="NavRowStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">@dimen/list_padding_h</item>
+        <item name="android:paddingRight">@dimen/list_padding_h</item>
+        <item name="android:background">?attr/listItemDrawable</item>
+    </style>
+
+    <style name="NavRowTextStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">@dimen/text_size_list_title</item>
+        <item name="android:textColor">?attr/textPrimary</item>
+    </style>
+
+    <style name="NavRowIconStyle">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginRight">16dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="NavRowDividerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginLeft">@dimen/list_padding_h</item>
+        <item name="android:background">?attr/divider</item>
+    </style>
+
+    <style name="NavGroupStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingLeft">@dimen/list_padding_h</item>
+        <item name="android:paddingRight">@dimen/list_padding_h</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textSize">@dimen/text_size_list_sub</item>
+        <item name="android:textColor">?attr/textSecondary</item>
+    </style>
+
+    <style name="NavRowValueStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:maxWidth">190dp</item>
+        <item name="android:textSize">@dimen/text_size_list_sub</item>
+        <item name="android:textColor">?attr/textSecondary</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+</resources>
